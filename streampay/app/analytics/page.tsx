@@ -66,11 +66,11 @@ export default function AnalyticsPage() {
       variants={containerVariants}
       initial="hidden"
       animate="visible"
-      className="space-y-8 pb-6"
+      className="space-y-8"
     >
       {/* Header */}
       <motion.div variants={itemVariants} className="text-center">
-        <h1 className="text-4xl md:text-5xl font-black tracking-tight mb-4 text-foreground">
+        <h1 className="text-4xl font-bold mb-4 bg-gradient-to-r from-somnia-500 to-somnia-700 bg-clip-text text-transparent">
           Analytics Dashboard
         </h1>
         <p className="text-muted-foreground max-w-2xl mx-auto">
@@ -79,7 +79,7 @@ export default function AnalyticsPage() {
       </motion.div>
 
       {/* Key Metrics */}
-      <motion.div variants={itemVariants} className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6">
+      <motion.div variants={itemVariants} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
         <Card>
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
             <CardTitle className="text-sm font-medium">Total Volume</CardTitle>
