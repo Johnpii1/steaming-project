@@ -59,7 +59,7 @@ export default function Dashboard() {
     return (
       <div className="animate-pulse space-y-8">
         <div className="h-32 bg-muted rounded-lg"></div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
           {[...Array(4)].map((_, i) => (
             <div key={i} className="h-24 bg-muted rounded-lg"></div>
           ))}
@@ -78,7 +78,7 @@ export default function Dashboard() {
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
-        className="text-center py-16 neo-card bg-card px-6"
+        className="text-center py-16"
       >
         <div className="max-w-md mx-auto">
           <div className="relative mb-8">
@@ -123,15 +123,15 @@ export default function Dashboard() {
       variants={containerVariants}
       initial="hidden"
       animate="visible"
-      className="space-y-8 pb-6"
+      className="space-y-8"
     >
       {/* Welcome Header */}
       <motion.div variants={itemVariants}>
-        <Card className="bg-somnia-500 text-white border-2 border-foreground shadow-[8px_8px_0px_0px_#111]">
+        <Card className="bg-gradient-to-r from-somnia-500 to-somnia-600 text-white border-0">
           <CardContent className="p-8">
             <div className="flex items-center justify-between">
               <div>
-                <h1 className="text-3xl md:text-5xl font-black mb-2 tracking-tight">
+                <h1 className="text-3xl font-bold mb-2">
                   Welcome back! 👋
                 </h1>
                 <p className="text-somnia-100 mb-4">
@@ -167,7 +167,7 @@ export default function Dashboard() {
       </motion.div>
 
       {/* Stats Grid */}
-      <motion.div variants={itemVariants} className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6">
+      <motion.div variants={itemVariants} className="grid grid-cols-1 md:grid-cols-4 gap-6">
         <Card>
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
             <CardTitle className="text-sm font-medium">Total Streams</CardTitle>
